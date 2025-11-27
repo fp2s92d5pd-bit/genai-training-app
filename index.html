@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GenAI Beginner Training</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-title">GenAI Beginner Training</div>
+    <nav class="app-nav">
+      <button class="nav-btn nav-btn-active" data-view="home" onclick="showView('home')">
+        Home
+      </button>
+      <button class="nav-btn" data-view="learn" onclick="showView('learn')">
+        Learn
+      </button>
+      <button class="nav-btn" data-view="quiz" onclick="showView('quiz')">
+        Quiz
+      </button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- HOME VIEW -->
+    <section id="view-home" class="view">
+      <h1>Welcome</h1>
+      <p>
+        This application will guide new auditors through a beginner-level GenAI curriculum,
+        using the Northern Trust–focused textbook as the core content.
+      </p>
+      <p>
+        Use the navigation above to move between <strong>Home</strong>, <strong>Learn</strong>,
+        and <strong>Quiz</strong>. As we build this out, you will see lesson cards, scenarios,
+        and quizzes appear in the other tabs.
+      </p>
+    </section>
+
+    <!-- LEARN VIEW -->
+    <section id="view-learn" class="view" style="display:none;">
+      <h1>Learn</h1>
+      <p>
+        This is where the lesson engine will live: chapter 1–style micro-lessons, scenarios,
+        and “check your understanding” prompts.
+      </p>
+      <p>We will wire in the real textbook content in the next steps.</p>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="view-quiz" class="view" style="display:none;">
+      <h1>Quiz</h1>
+      <p>
+        This is where the quiz engine will live: short knowledge checks mapped to the
+        beginner learning objectives.
+      </p>
+      <p>We will connect this to a question bank once the lesson flow is in place.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

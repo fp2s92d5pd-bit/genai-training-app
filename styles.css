@@ -1,0 +1,73 @@
+/* Base page styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  background: #f5f7fb;
+  color: #111827;
+}
+
+/* Header and navigation */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  background: #111827;
+  color: #f9fafb;
+}
+
+.app-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.app-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  background: transparent;
+  color: #e5e7eb;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-btn:hover {
+  background: #1f2937;
+}
+
+.nav-btn-active {
+  background: #f97316;
+  color: #111827;
+}
+
+/* Main content area */
+
+.app-main {
+  padding: 1.5rem 1.75rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.view h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.view p {
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
